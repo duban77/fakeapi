@@ -1,0 +1,66 @@
+.splash-container {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(180deg, #f5f5f5 0%, #e8e8e8 100%);
+  z-index: 9999;
+  animation: fadeOut 0.6s ease-in-out 1.8s forwards;
+}
+
+.splash-icon {
+  width: 150px;
+  height: 150px;
+  margin-bottom: 1.2rem;
+  border-radius: 28px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  animation: bounceIn 1.2s ease-out;
+}
+
+.splash-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #222;
+  letter-spacing: 1.2px;
+  font-family: "Poppins", sans-serif;
+  text-transform: uppercase;
+  animation: fadeInUp 1.4s ease-in-out;
+}
+
+/* Efectos */
+@keyframes bounceIn {
+  0% {
+    transform: scale(0.3);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 1;
+  }
+  70% {
+    transform: scale(0.95);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
